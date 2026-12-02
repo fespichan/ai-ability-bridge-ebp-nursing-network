@@ -1,0 +1,17 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# Raw data and internal (non-public) files must never be committed
+*Submissions*.csv
+*Submissions*.xlsx
+*CONFIDENCIAL*
+public/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,25 @@
+variable,category,n,pct
+wave,1,86,36.9
+wave,2,147,63.1
+sex,Female,197,84.5
+sex,Male,35,15
+sex,Prefer not to say,1,0.4
+cycle,III–IV,38,16.3
+cycle,IX–X,44,18.9
+cycle,I–II,82,35.2
+cycle,VII–VIII,9,3.9
+cycle,V–VI,60,25.8
+methods_course,No,91,39.1
+methods_course,Yes,142,60.9
+uses_ai,No,1,0.4
+uses_ai,Yes,232,99.6
+ai_frequency,Daily,62,26.6
+ai_frequency,Monthly,37,15.9
+ai_frequency,Never,1,0.4
+ai_frequency,Rarely,24,10.3
+ai_frequency,Weekly,109,46.8
+ai_tool,chatbots,129,55.4
+ai_tool,reference_managers,113,48.5
+ai_tool,data_analysis,105,45.1
+ai_tool,translation_writing,96,41.2
+ai_tool,other,42,18

@@ -1,0 +1,9 @@
+step,n
+Records received on the platform,325
+Excluded: no informed consent,4
+Excluded: younger than 18 years,6
+Excluded: incomplete questionnaire,0
+Excluded: duplicate participation (same DNI; first response kept),41
+Excluded: invariant pattern (same option in all 47 items),27
+Excluded: near-invariant pattern (>= 43 of 47 items in the same option),14
+Final analytic sample,233

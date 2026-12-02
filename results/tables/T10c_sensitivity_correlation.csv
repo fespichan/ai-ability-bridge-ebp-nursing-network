@@ -1,0 +1,5 @@
+analysis,r_with_main
+A_EBP25items,0.912
+B_straightlining_only,0.999
+C_no_filter,0.998
+D_threshold,0.992

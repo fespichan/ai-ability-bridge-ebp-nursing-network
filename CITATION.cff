@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "AI ability as the bridge: a psychometric network analysis of artificial intelligence readiness and evidence-based practice competence in nursing students (code and data)"
+version: "1.0"
+date-released: 2026-12-02
+license: MIT
+type: dataset
+authors:
+  - family-names: "Siccha Macassi"
+    given-names: "Ana Lucy"
+    affiliation: "Universidad Nacional del Callao"
+    orcid: "https://orcid.org/0000-0002-2911-9772"
+  - family-names: "López de Gómez"
+    given-names: "Ana Elvira"
+    affiliation: "Universidad Nacional del Callao"
+  - family-names: "Moreno Obregón"
+    given-names: "Agustina Pilar"
+    affiliation: "Universidad Nacional del Callao"
+  - family-names: "Espichán Jáuregui"
+    given-names: "Fabio Francisco"
+    affiliation: "Universidad Nacional del Callao"
+    orcid: "https://orcid.org/0000-0001-8684-8114"
+doi: "10.5281/zenodo.24733841"
+repository-code: "https://github.com/fespichan/ai-ability-bridge-ebp-nursing-network"

@@ -1,0 +1,5 @@
+model,converged,chisq.scaled,df.scaled,pvalue.scaled,cfi.scaled,tli.scaled,rmsea.scaled,rmsea.ci.lower.scaled,rmsea.ci.upper.scaled,srmr
+MAIRS_MS,TRUE,897.324,203,0,0.963,0.958,0.121,0.113,0.13,0.061
+EBP_COQ,TRUE,4186.202,272,0,0.683,0.65,0.249,0.242,0.256,0.206
+EBP_COQ_method_factor,TRUE,1300.845,265,0,0.916,0.905,0.13,0.123,0.137,0.095
+EBP_COQ_refined,TRUE,619.202,132,0,0.956,0.948,0.126,0.116,0.136,0.067

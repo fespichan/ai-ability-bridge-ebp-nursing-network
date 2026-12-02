@@ -1,0 +1,4 @@
+statistic,CS,interpretation
+bridgeExpectedInfluence,0.438,Acceptable (>= 0.25)
+edge,0.751,Ideal (>= 0.50)
+expectedInfluence,0.674,Ideal (>= 0.50)

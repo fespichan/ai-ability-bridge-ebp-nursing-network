@@ -1,0 +1,13 @@
+dimension,n_items,alpha,omega,mean_inter_item_r
+MAIRS_Cognition,8,0.923,0.924,0.602
+MAIRS_Ability,8,0.947,0.947,0.691
+MAIRS_Vision,3,0.921,0.921,0.795
+MAIRS_Ethics,3,0.918,0.919,0.79
+EBP_Attitude,13,0.874,0.918,0.391
+EBP_Skills,6,0.662,0.519,0.242
+EBP_Knowledge,6,0.582,0.673,0.205
+MAIRS_total,22,0.968,NA,NA
+EBP_total,25,0.869,NA,NA
+EBP_Attitude_refined,11,0.942,0.947,0.609
+EBP_Skills_refined,3,0.837,0.839,0.633
+EBP_Knowledge_refined,4,0.863,0.865,0.615
