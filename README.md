@@ -3,7 +3,7 @@
 R code and de-identified data for the project **"Artificial intelligence and research competences in nursing students, Faculty of Health Sciences, 2026"** (*Inteligencia artificial y competencias investigativas en estudiantes de enfermería, Facultad de Ciencias de la Salud 2026*). Universidad Nacional del Callao (UNAC), Peru. Funded by Faculty Council Resolution No. 319-2026-CF/FCS.
 
 - **Principal investigator:** Ana Lucy Siccha Macassi (ORCID [0000-0002-2911-9772](https://orcid.org/0000-0002-2911-9772))
-- **Co-investigators:** Ana Elvira López y Rojas (ORCID [0000-0002-2326-7010](https://orcid.org/0000-0002-2326-7010)); Agustina Pilar Moreno Obregón (ORCID [0000-0002-4737-024X](https://orcid.org/0000-0002-4737-024X))
+- **Co-investigators:** Ana Elvira López y Rojas (ORCID [0000-0003-0482-9468](https://orcid.org/0000-0003-0482-9468)); Agustina Pilar Moreno Obregón (ORCID [0000-0002-4737-024X](https://orcid.org/0000-0002-4737-024X))
 - **Data analysis:** Fabio Francisco Espichán Jáuregui (ORCID [0000-0001-8684-8114](https://orcid.org/0000-0001-8684-8114))
 
 **DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733841.svg)](https://doi.org/10.5281/zenodo.24733841)
