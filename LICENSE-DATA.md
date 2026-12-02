@@ -7,4 +7,4 @@ https://creativecommons.org/licenses/by/4.0/
 You may share and adapt them for any purpose, provided that you give appropriate
 credit (see "Suggested citation" in README.md).
 
-(c) 2026 Ana Lucy Siccha Macassi, Ana Elvira López de Gómez, Agustina Pilar Moreno Obregón, Fabio Francisco Espichán Jáuregui. Universidad Nacional del Callao, Peru.
+(c) 2026 Ana Lucy Siccha Macassi, Ana Elvira López y Rojas, Agustina Pilar Moreno Obregón, Fabio Francisco Espichán Jáuregui. Universidad Nacional del Callao, Peru.
