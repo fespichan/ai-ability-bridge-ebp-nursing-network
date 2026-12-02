@@ -82,4 +82,4 @@ Zhu Y, Wen F, Wu J, Huang P, Zhang Y. Identifying highly correlated determinants
 - **Code** (`R/`, `run_all.R`): MIT License (`LICENSE`).
 - **Data, tables and figures** (`data/`, `results/`): Creative Commons Attribution 4.0 International (CC BY 4.0; `LICENSE-DATA.md`).
 
-**Suggested citation:** Siccha Macassi AL, López y Rojas AE, Moreno Obregón AP, Espichán Jáuregui FF. AI ability as the bridge: a psychometric network analysis of artificial intelligence readiness and evidence-based practice competence in nursing students (code and data) [dataset and software]. Version 1.0. Zenodo; 2026. doi:10.5281/zenodo.24733841
+**Suggested citation:** Espichán Jáuregui FF, Siccha Macassi AL, López y Rojas AE, Moreno Obregón AP. AI ability as the bridge: a psychometric network analysis of artificial intelligence readiness and evidence-based practice competence in nursing students (code and data) [dataset and software]. Version 1.0. Zenodo; 2026. doi:10.5281/zenodo.24733841
