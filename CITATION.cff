@@ -8,7 +8,7 @@ type: dataset
 authors:
   - family-names: "Espichán Jáuregui"
     given-names: "Fabio Francisco"
-    affiliation: "Facultad de Ciencias de la Salud, Universidad Nacional del Callao, Callao, Peru; Facultad de Ciencias e Ingeniería, Universidad Peruana Cayetano Heredia, Lima, Peru"
+    affiliation: "Facultad de Ciencias de la Salud, Universidad Nacional del Callao, Callao, Peru"
     orcid: "https://orcid.org/0000-0001-8684-8114"
   - family-names: "Siccha Macassi"
     given-names: "Ana Lucy"
